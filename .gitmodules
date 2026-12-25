@@ -1,0 +1,3 @@
+[submodule "vendor/own"]
+	path = vendor/own
+	url = https://github.com/sanhacks1/sub-own-3c87.git
